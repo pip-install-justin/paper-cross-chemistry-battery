@@ -1,0 +1,75 @@
+{
+  "cost_of_chem_shift_per_kwh": {
+    "LFP": {
+      "stationary": 10.174129353233829,
+      "offgrid": -11.318407960199004
+    },
+    "NMC": {
+      "stationary": 30.869565217391305,
+      "offgrid": 74.50592885375494
+    },
+    "NCA": {
+      "stationary": 6.083333333333334,
+      "offgrid": 14.083333333333336
+    }
+  },
+  "accuracy_neq_cost": {
+    "reorder_spearman": 0.7939393939393938,
+    "methods": [
+      {
+        "method": "coral",
+        "mape": 56.55940070775951,
+        "cost_per_kwh": 38.21011673151751
+      },
+      {
+        "method": "dann",
+        "mape": 59.6156154436158,
+        "cost_per_kwh": 36.83852140077821
+      },
+      {
+        "method": "dummy",
+        "mape": 82.18220390933799,
+        "cost_per_kwh": 57.82101167315175
+      },
+      {
+        "method": "elastic_net",
+        "mape": 83.5090429282363,
+        "cost_per_kwh": 41.206225680933855
+      },
+      {
+        "method": "erm_mlp",
+        "mape": 63.41163724072442,
+        "cost_per_kwh": 40.91439688715953
+      },
+      {
+        "method": "groupdro",
+        "mape": 59.01017591048154,
+        "cost_per_kwh": 37.36381322957198
+      },
+      {
+        "method": "irm",
+        "mape": 54.782409137959654,
+        "cost_per_kwh": 39.59143968871595
+      },
+      {
+        "method": "mixstyle",
+        "mape": 62.14750365646078,
+        "cost_per_kwh": 40.14591439688716
+      },
+      {
+        "method": "naive_transfer",
+        "mape": 88.30146884713889,
+        "cost_per_kwh": 47.14007782101167
+      },
+      {
+        "method": "vrex",
+        "mape": 59.6876404018502,
+        "cost_per_kwh": 39.280155642023345
+      }
+    ]
+  },
+  "sensitivity_sign_positive_fraction": {
+    "stationary": 1.0,
+    "offgrid": 1.0
+  }
+}

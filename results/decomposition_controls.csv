@@ -1,0 +1,20 @@
+contrast,train,test,n_train,n_test,mape,sym_log_err,mape_q25,mape_q75,median_ratio,mape_level_corrected,frac_clipped
+within_lab_cv[NCA/TJU],5-fold within NCA/TJU,NCA/TJU,34,42,23.2858,0.1023,,,0.9623,24.0952,
+same_lab_other_chem[TJU],NMC/TJU,NCA/TJU,22,42,117.8857,0.2826,,,1.8736,49.6265,0.0000
+other_lab_same_chem[TJU],NCA/SNL,NCA/TJU,18,42,57.4850,0.2242,,,0.7578,72.5052,0.0000
+other_lab_other_chem_matched_k[TJU],NMC from other labs (k=22),NCA/TJU,22,42,57.4207,0.2115,50.6022,67.9834,0.8581,62.6511,0.0000
+other_lab_other_chem_all[TJU],4 groups,NCA/TJU,231,42,56.5683,0.1942,,,0.9475,59.2758,0.0000
+within_lab_cv[NCA/SNL],5-fold within NCA/SNL,NCA/SNL,15,18,19.2969,0.0811,,,0.9972,19.3517,
+same_lab_other_chem[SNL],NMC/SNL,NCA/SNL,7,18,189.1194,0.4284,,,2.3195,66.6604,0.1667
+other_lab_same_chem[SNL],NCA/TJU,NCA/SNL,42,18,195.6624,0.4354,,,3.0109,37.8487,0.3889
+other_lab_other_chem_matched_k[SNL],NMC from other labs (k=7),NCA/SNL,7,18,48.1851,0.1916,35.4016,73.7586,1.2157,28.4929,0.0556
+other_lab_other_chem_all[SNL],4 groups,NCA/SNL,246,18,25.3264,0.1068,,,1.1369,19.0756,0.0000
+within_chem_lolo[LFP/HUST],LFP/MATR,LFP/HUST,124,77,171.1343,0.4242,,,2.6210,17.9415,0.9610
+within_chem_lolo[LFP/MATR],LFP/HUST,LFP/MATR,77,124,33.7310,0.1961,,,0.6633,37.2328,0.9919
+within_chem_lolo[NMC/ISU],4 groups,NMC/ISU,138,115,129.4485,0.2762,,,1.5750,73.4791,0.1913
+within_chem_lolo[NMC/MICH],4 groups,NMC/MICH,213,40,195.7168,0.4588,,,2.7709,19.8881,0.0000
+within_chem_lolo[NMC/SDU],4 groups,NMC/SDU,184,69,43.8050,0.2198,,,1.1163,39.0911,0.1014
+within_chem_lolo[NMC/SNL],4 groups,NMC/SNL,246,7,38.8046,0.1913,,,0.9346,40.5206,0.0000
+within_chem_lolo[NMC/TJU],4 groups,NMC/TJU,231,22,39.4704,0.2215,,,0.6188,25.0940,0.0000
+within_chem_lolo[NCA/SNL],NCA/TJU,NCA/SNL,42,18,195.6624,0.4354,,,3.0109,37.8487,0.3889
+within_chem_lolo[NCA/TJU],NCA/SNL,NCA/TJU,18,42,57.4850,0.2242,,,0.7578,72.5052,0.0000

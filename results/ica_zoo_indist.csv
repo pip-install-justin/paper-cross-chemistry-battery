@@ -1,0 +1,10 @@
+feature_set,chemistry,indist_mape
+base,LFP,34.825
+base,NMC,34.150
+base,NCA,41.191
+ica,LFP,21.891
+ica,NMC,30.726
+ica,NCA,42.042
+baseica,LFP,32.619
+baseica,NMC,26.451
+baseica,NCA,47.751

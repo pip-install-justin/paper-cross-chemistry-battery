@@ -1,0 +1,7 @@
+mode,held_out,mape,rmse,n_test
+normalised,LFP,42.6629,789.2733,201
+normalised,NMC,122.4917,650.3079,253
+normalised,NCA,55.9664,198.8932,60
+absolute,LFP,52.6059,966.5550,201
+absolute,NMC,198.6839,1134.9447,253
+absolute,NCA,53.0518,176.1700,60

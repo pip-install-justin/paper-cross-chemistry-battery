@@ -1,0 +1,4 @@
+chemistry,n,median_fwhm_points,iqr_lo,iqr_hi
+LFP,201,98,52,100
+NMC,253,384,202,509
+NCA,60,504,470,572

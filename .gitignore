@@ -1,0 +1,22 @@
+# Raw datasets: fetched by scripts/download_data.py, never committed
+/data/*
+!/data/.gitkeep
+
+# Corpus cache, rebuilt by scripts/build_corpus.py
+results/corpus_features.npz
+
+# Per-step logs written by scripts/run_all.py --jobs
+/logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,17 @@
+{
+  "matr/2017-05-12_batchdata_updated_struct_errorcorrect.mat": {
+    "bytes": 3025320241,
+    "provisional": false,
+    "sha256": "9d928ab978f0e3c70b31cb833a749fedd35094d01af76475d69b40aa3497f5ba"
+  },
+  "matr/2017-06-30_batchdata_updated_struct_errorcorrect.mat": {
+    "bytes": 2007331155,
+    "provisional": false,
+    "sha256": "63ab200d09ecb237fee5ef3a5c5db76e3212e3206a0bd92f769e1427fed338b8"
+  },
+  "matr/2018-04-12_batchdata_updated_struct_errorcorrect.mat": {
+    "bytes": 3236690412,
+    "provisional": false,
+    "sha256": "62c30e413b63e6144720e016deed3661fac8468641794a5807b123fe84717998"
+  }
+}

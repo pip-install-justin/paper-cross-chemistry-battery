@@ -1,0 +1,6 @@
+method,knob,oracle_best_avg_mape,best_weight_per_fold,beats_naive,beats_erm,naive_transfer_ref,erm_ref,source_selected_avg_mape,source_selected_weight_per_fold
+irm,penalty_weight,60.9447,LFP=10;NMC=0.1;NCA=1,True,True,76.5,63.8,63.7216,LFP=1;NMC=1000;NCA=100
+vrex,penalty_weight,63.3696,LFP=1;NMC=1;NCA=0.1,True,True,76.5,63.8,64.0743,LFP=10;NMC=1000;NCA=1000
+coral,penalty_weight,60.8481,LFP=1;NMC=10;NCA=0.1,True,True,76.5,63.8,62.7634,LFP=1;NMC=0.1;NCA=0.1
+dann,penalty_weight,52.7130,LFP=1;NMC=100;NCA=0.1,True,True,76.5,63.8,66.5101,LFP=0.1;NMC=1;NCA=1000
+groupdro,groupdro_eta,55.4308,LFP=1;NMC=0.1;NCA=1,True,True,76.5,63.8,58.5613,LFP=0.1;NMC=1;NCA=1

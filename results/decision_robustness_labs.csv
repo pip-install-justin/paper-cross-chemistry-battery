@@ -1,0 +1,73 @@
+analysis,chemistry,lab,scenario,method,value_per_kwh,ci_lo,ci_hi,n_cells
+by_lab,LFP,HUST,stationary,elastic_net,23.6364,,,77
+by_lab,LFP,MATR,stationary,elastic_net,1.8145,,,124
+lab_bootstrap,LFP,2 labs,stationary,elastic_net,10.1741,1.8145,23.6364,201
+by_lab,LFP,HUST,stationary,erm_mlp,0.8442,,,77
+by_lab,LFP,MATR,stationary,erm_mlp,11.25,,,124
+lab_bootstrap,LFP,2 labs,stationary,erm_mlp,7.2637,0.8442,11.25,201
+by_lab,LFP,HUST,stationary,irm,0.8442,,,77
+by_lab,LFP,MATR,stationary,irm,7.5806,,,124
+lab_bootstrap,LFP,2 labs,stationary,irm,5.0,0.8442,7.5806,201
+by_lab,LFP,HUST,offgrid,elastic_net,23.6364,,,77
+by_lab,LFP,MATR,offgrid,elastic_net,-33.0242,,,124
+lab_bootstrap,LFP,2 labs,offgrid,elastic_net,-11.3184,-33.0242,23.6364,201
+by_lab,LFP,HUST,offgrid,erm_mlp,0.8442,,,77
+by_lab,LFP,MATR,offgrid,erm_mlp,-23.5887,,,124
+lab_bootstrap,LFP,2 labs,offgrid,erm_mlp,-14.2289,-23.5887,0.8442,201
+by_lab,LFP,HUST,offgrid,irm,0.8442,,,77
+by_lab,LFP,MATR,offgrid,irm,-27.2581,,,124
+lab_bootstrap,LFP,2 labs,offgrid,irm,-16.4925,-27.2581,0.8442,201
+by_lab,NMC,ISU,stationary,elastic_net,38.1739,,,115
+by_lab,NMC,MICH,stationary,elastic_net,90.0,,,40
+by_lab,NMC,SDU,stationary,elastic_net,-2.6087,,,69
+by_lab,NMC,SNL,stationary,elastic_net,0.0,,,7
+by_lab,NMC,TJU,stationary,elastic_net,0.0,,,22
+lab_bootstrap,NMC,5 labs,stationary,elastic_net,30.8696,-2.069,62.069,253
+by_lab,NMC,ISU,stationary,erm_mlp,34.6957,,,115
+by_lab,NMC,MICH,stationary,erm_mlp,90.0,,,40
+by_lab,NMC,SDU,stationary,erm_mlp,-2.6087,,,69
+by_lab,NMC,SNL,stationary,erm_mlp,0.0,,,7
+by_lab,NMC,TJU,stationary,erm_mlp,0.0,,,22
+lab_bootstrap,NMC,5 labs,stationary,erm_mlp,29.2885,-2.069,62.069,253
+by_lab,NMC,ISU,stationary,irm,32.3913,,,115
+by_lab,NMC,MICH,stationary,irm,90.0,,,40
+by_lab,NMC,SDU,stationary,irm,-4.5652,,,69
+by_lab,NMC,SNL,stationary,irm,0.0,,,7
+by_lab,NMC,TJU,stationary,irm,0.0,,,22
+lab_bootstrap,NMC,5 labs,stationary,irm,27.7075,-3.6207,62.069,253
+by_lab,NMC,ISU,offgrid,elastic_net,75.7391,,,115
+by_lab,NMC,MICH,offgrid,elastic_net,234.0,,,40
+by_lab,NMC,SDU,offgrid,elastic_net,11.3043,,,69
+by_lab,NMC,SNL,offgrid,elastic_net,0.0,,,7
+by_lab,NMC,TJU,offgrid,elastic_net,0.0,,,22
+lab_bootstrap,NMC,5 labs,offgrid,elastic_net,74.5059,6.1417,161.3793,253
+by_lab,NMC,ISU,offgrid,erm_mlp,66.6957,,,115
+by_lab,NMC,MICH,offgrid,erm_mlp,234.0,,,40
+by_lab,NMC,SDU,offgrid,erm_mlp,11.3043,,,69
+by_lab,NMC,SNL,offgrid,erm_mlp,0.0,,,7
+by_lab,NMC,TJU,offgrid,erm_mlp,0.0,,,22
+lab_bootstrap,NMC,5 labs,offgrid,erm_mlp,70.3953,6.1417,161.3793,253
+by_lab,NMC,ISU,offgrid,irm,61.6087,,,115
+by_lab,NMC,MICH,offgrid,irm,234.0,,,40
+by_lab,NMC,SDU,offgrid,irm,4.7101,,,69
+by_lab,NMC,SNL,offgrid,irm,0.0,,,7
+by_lab,NMC,TJU,offgrid,irm,0.0,,,22
+lab_bootstrap,NMC,5 labs,offgrid,irm,66.2846,2.5591,161.3793,253
+by_lab,NCA,SNL,stationary,elastic_net,16.6667,,,18
+by_lab,NCA,TJU,stationary,elastic_net,1.5476,,,42
+lab_bootstrap,NCA,2 labs,stationary,elastic_net,6.0833,1.5476,16.6667,60
+by_lab,NCA,SNL,stationary,erm_mlp,33.3333,,,18
+by_lab,NCA,TJU,stationary,erm_mlp,14.2857,,,42
+lab_bootstrap,NCA,2 labs,stationary,erm_mlp,20.0,14.2857,33.3333,60
+by_lab,NCA,SNL,stationary,irm,35.2778,,,18
+by_lab,NCA,TJU,stationary,irm,17.619,,,42
+lab_bootstrap,NCA,2 labs,stationary,irm,22.9167,17.619,35.2778,60
+by_lab,NCA,SNL,offgrid,elastic_net,43.3333,,,18
+by_lab,NCA,TJU,offgrid,elastic_net,1.5476,,,42
+lab_bootstrap,NCA,2 labs,offgrid,elastic_net,14.0833,1.5476,43.3333,60
+by_lab,NCA,SNL,offgrid,erm_mlp,86.6667,,,18
+by_lab,NCA,TJU,offgrid,erm_mlp,37.1429,,,42
+lab_bootstrap,NCA,2 labs,offgrid,erm_mlp,52.0,37.1429,86.6667,60
+by_lab,NCA,SNL,offgrid,irm,97.5,,,18
+by_lab,NCA,TJU,offgrid,irm,55.7143,,,42
+lab_bootstrap,NCA,2 labs,offgrid,irm,68.25,55.7143,97.5,60

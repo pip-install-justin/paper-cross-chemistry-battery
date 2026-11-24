@@ -1,0 +1,24 @@
+\begin{tabular}{llcccccc}
+\toprule
+ & & & & & & \multicolumn{2}{c}{Level-corrected} \\
+\cmidrule(lr){7-8}
+Features & Model & MAPE & Sym.\ err. & Level miss & Rank & MAPE & Sym.\ err. \\
+\midrule
+$\Delta Q$ & Constant (source) & 88.7 & 0.303 & 1.93$\times$ & -- & 47.4 & 0.177 \\
+$\Delta Q$ & Elastic net & 73.7 & 0.288 & 1.50$\times$ & +0.17 & 52.7 & 0.247 \\
+$\Delta Q$ & Naive transfer & 76.5 & 0.334 & 1.46$\times$ & +0.20 & 63.6 & 0.288 \\
+$\Delta Q$ & ERM & 63.8 & 0.238 & 1.19$\times$ & +0.17 & 58.3 & 0.227 \\
+$\Delta Q$ & IRM & 61.4 & 0.228 & 1.23$\times$ & +0.19 & 52.0 & 0.207 \\
+$\Delta Q$ & GroupDRO & 61.6 & 0.229 & 1.16$\times$ & +0.22 & 55.3 & 0.218 \\
+\midrule
+ICA & Elastic net & 41.8 & 0.197 & 1.26$\times$ & +0.47 & 40.6 & 0.166 \\
+ICA & ERM & 59.0 & 0.268 & 1.23$\times$ & +0.33 & 63.2 & 0.234 \\
+ICA & IRM & 68.2 & 0.262 & 1.22$\times$ & +0.36 & 68.8 & 0.237 \\
+ICA & GroupDRO & 55.7 & 0.265 & 1.22$\times$ & +0.30 & 59.9 & 0.233 \\
+\midrule
+$\Delta Q$+ICA & Elastic net & 65.8 & 0.263 & 1.37$\times$ & +0.24 & 54.9 & 0.239 \\
+$\Delta Q$+ICA & ERM & 50.1 & 0.209 & 1.16$\times$ & +0.29 & 49.7 & 0.193 \\
+\midrule
+-- & Target-median constant & 47.4 & 0.177 & 1.00$\times$ & -- & 47.4 & 0.177 \\
+\bottomrule
+\end{tabular}

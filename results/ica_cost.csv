@@ -1,0 +1,7 @@
+chemistry,scenario,blind_dq_cost,blind_ica_cost,within_dq_cost,shift_dq,shift_ica,recovered,recovered_frac,blind_dq_fa,blind_ica_fa
+LFP,stationary,24.900,18.856,14.726,10.174,4.129,6.045,0.5941,0.0000,0.0398
+LFP,offgrid,24.900,25.224,36.219,-11.318,-10.995,-0.323,nan,0.0000,0.0398
+NMC,stationary,59.012,39.783,28.142,30.870,11.640,19.229,0.6229,0.4308,0.3439
+NMC,offgrid,127.945,94.802,53.439,74.506,41.364,33.142,0.4448,0.4308,0.3439
+NCA,stationary,20.750,15.750,14.667,6.083,1.083,5.000,0.8219,0.0667,0.0167
+NCA,offgrid,31.417,18.417,17.333,14.083,1.083,13.000,0.9231,0.0667,0.0167

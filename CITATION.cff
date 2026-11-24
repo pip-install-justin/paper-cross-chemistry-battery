@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, its code or its results, please cite it as below, together with the original datasets listed in docs/DATASETS.md."
+type: software
+title: "Leave-one-chemistry-out benchmark for early-cycle lithium-ion battery life prediction: code and results"
+doi: 10.5281/zenodo.24601956
+version: 1.0.0
+date-released: 2026-11-24
+authors:
+  - family-names: Jenish
+    given-names: Justin
+    affiliation: Independent Researcher
+    email: jjenish.research@gmail.com
+    orcid: "https://orcid.org/0009-0006-3590-8360"
+license: MIT
+repository-code: "https://github.com/pip-install-justin/paper-cross-chemistry-battery"
+abstract: >-
+  A reproducible leave-one-chemistry-out benchmark of early-cycle lithium-ion battery life
+  prediction over 514 LFP, NMC and NCA cells from seven laboratories, with the code that builds
+  the corpus from public data, runs every model and analysis, and regenerates every result file,
+  table and figure.
+keywords:
+  - battery cycle-life prediction
+  - lithium-ion batteries
+  - cross-chemistry generalization
+  - leave-one-chemistry-out
+  - domain generalization
+  - distribution shift
+  - incremental capacity analysis
+  - benchmark

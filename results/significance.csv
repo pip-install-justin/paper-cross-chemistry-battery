@@ -1,0 +1,9 @@
+method,median_diff_vs_erm,wilcoxon_p,verdict
+naive_transfer,5.53,0.1354,indistinguishable from ERM
+elastic_net,-0.96,0.5245,indistinguishable from ERM
+dann,-0.59,0.9780,indistinguishable from ERM
+coral,-2.43,0.3303,indistinguishable from ERM
+irm,-0.94,0.8040,indistinguishable from ERM
+vrex,-0.01,0.8904,indistinguishable from ERM
+groupdro,-0.72,0.3591,indistinguishable from ERM
+mixstyle,0.80,0.4887,indistinguishable from ERM

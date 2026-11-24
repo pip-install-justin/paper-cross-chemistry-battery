@@ -1,0 +1,13 @@
+rule,threshold_frac,reference,held_out,n_admitted,n_test,mape
+80%-initial,0.8,initial,LFP,433,120,42.1360
+80%-initial,0.8,initial,NMC,433,253,118.7695
+80%-initial,0.8,initial,NCA,433,60,63.3796
+85%-initial,0.85,initial,LFP,514,201,50.8765
+85%-initial,0.85,initial,NMC,514,253,111.5751
+85%-initial,0.85,initial,NCA,514,60,43.2095
+90%-initial,0.9,initial,LFP,514,201,51.0542
+90%-initial,0.9,initial,NMC,514,253,100.3494
+90%-initial,0.9,initial,NCA,514,60,22.8729
+80%-nominal,0.8,nominal,LFP,347,43,39.9406
+80%-nominal,0.8,nominal,NMC,347,244,1111.0870
+80%-nominal,0.8,nominal,NCA,347,60,71.2292

@@ -1,0 +1,11 @@
+method,avg_mape,mean_diff,wilcoxon_p,tost_verdict,ci90_lo,ci90_hi,ttest_p,tost_verdict_margin5,tost_verdict_margin15
+dummy,80.333,16.462,0.5703,inconclusive,-20.783,53.706,0.4349,inconclusive,inconclusive
+elastic_net,57.740,-6.131,0.4961,inconclusive,-16.971,4.710,0.3237,inconclusive,inconclusive
+naive_transfer,82.319,18.448,0.8203,inconclusive,-15.679,52.575,0.3442,inconclusive,inconclusive
+erm_mlp,63.871,0.000,1.0000,reference,,,,,
+dann,60.057,-3.813,0.1289,equivalent,-8.401,0.774,0.1607,inconclusive,equivalent
+coral,67.362,3.491,0.5703,inconclusive,-5.796,12.779,0.5043,inconclusive,equivalent
+irm,59.859,-4.012,0.8203,inconclusive,-11.422,3.398,0.3435,inconclusive,equivalent
+vrex,63.489,-0.382,0.9102,equivalent,-3.899,3.136,0.8451,equivalent,equivalent
+groupdro,63.448,-0.423,0.7344,equivalent,-4.445,3.599,0.8498,equivalent,equivalent
+mixstyle,63.964,0.093,1.0000,equivalent,-1.905,2.092,0.9329,equivalent,equivalent
